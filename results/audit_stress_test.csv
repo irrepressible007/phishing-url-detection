@@ -1,0 +1,13 @@
+rewrite,model,flagged
+unchanged,Logistic regression,0.0383
+unchanged,Decision tree,0.0161
+unchanged,Gradient boosting,0.0152
+without www.,Logistic regression,0.4211
+without www.,Decision tree,1.0000
+without www.,Gradient boosting,1.0000
+with trailing /,Logistic regression,0.5458
+with trailing /,Decision tree,0.5267
+with trailing /,Gradient boosting,0.5364
+with /about,Logistic regression,0.5585
+with /about,Decision tree,0.5298
+with /about,Gradient boosting,0.5484

@@ -1,0 +1,20 @@
+{
+  "model": "Gradient boosting",
+  "n_dev": 175228,
+  "n_test": 43808,
+  "phishing_share_test": 0.3846101168736304,
+  "default_threshold": {
+    "accuracy": 0.8672616873630388,
+    "precision": 0.9469377835385613,
+    "recall": 0.6937503709418956,
+    "f1": 0.8008084129757134,
+    "roc_auc": 0.9061686713436828,
+    "avg_precision": 0.9017648901514227,
+    "recall_at_1pct_fpr": 0.660335924980711
+  },
+  "alert_threshold": {
+    "value": 0.648683690987502,
+    "recall": 0.6556472194195502,
+    "fpr": 0.00860566044734597
+  }
+}

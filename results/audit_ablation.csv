@@ -1,0 +1,13 @@
+features,model,accuracy,precision,recall,f1,roc_auc,avg_precision,recall_at_1pct_fpr
+All dataset columns,Logistic regression,0.9997,1.0000,0.9993,0.9996,1.0000,1.0000,1.0000
+All dataset columns,Decision tree,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000
+All dataset columns,Gradient boosting,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000
+Coursework 'leak-free' set,Logistic regression,0.8955,0.9534,0.7943,0.8666,0.9550,0.9560,0.7427
+Coursework 'leak-free' set,Decision tree,0.9261,0.9789,0.8452,0.9071,0.9615,0.9560,0.8371
+Coursework 'leak-free' set,Gradient boosting,0.9957,0.9968,0.9930,0.9949,0.9990,0.9992,0.9961
+"Same ideas, recomputed from the URL",Logistic regression,0.8743,0.9364,0.7570,0.8372,0.9180,0.9258,0.6991
+"Same ideas, recomputed from the URL",Decision tree,0.8982,0.9731,0.7832,0.8679,0.9216,0.9154,0.7750
+"Same ideas, recomputed from the URL",Gradient boosting,0.9067,0.9752,0.8019,0.8801,0.9409,0.9473,0.7939
+"Hostname only, unseen domains",Logistic regression,0.8473,0.9203,0.6602,0.7688,0.8888,0.8829,0.6006
+"Hostname only, unseen domains",Decision tree,0.8530,0.9126,0.6832,0.7815,0.8821,0.8515,0.6130
+"Hostname only, unseen domains",Gradient boosting,0.8673,0.9469,0.6938,0.8008,0.9062,0.9018,0.6603

@@ -1,0 +1,4 @@
+rule,accuracy,phishing_caught,legitimate_flagged
+Always answer 'legitimate',0.5719,0.0000,0.0000
+Starts with https://www. and has no further slash,0.9973,0.9938,0.0000
+URLLength - sum(character counts) == 12,0.9896,0.9756,0.0000
