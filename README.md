@@ -113,8 +113,7 @@ tests/          39 tests
 
 ## Background
 
-This began as a group project for CSE427 (Machine Learning) at BRAC University by Istiak Ahmmed Bishal, Alvy Siddiqee
-Shawon and Md. Ameer Hamza. The group identified the page-content columns, `URLSimilarityIndex` and `IsHTTPS` as leaks
+This began as a group project for CSE427 (Machine Learning) at BRAC University by Ameer Hamza. The group identified the page-content columns, `URLSimilarityIndex` and `IsHTTPS` as leaks
 and compared seven classifiers on the remaining "leak-free" features, with gradient boosting reaching 98.8%.
 
 This repository is a later rewrite. It corrects three things in that version:
